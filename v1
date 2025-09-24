@@ -1,0 +1,549 @@
+<!-- floating button-->
+
+
+<div class="bubble-button8e81" id="floating_button_widget8e81" style="overflow: visible; justify-content: center; gap: 0px; border-radius: 1px; padding: 2.3px 9px; opacity: 1; cursor: pointer; align-self: center; width: fit-content; justify-self: flex-end; height: max-content; flex-grow: 0; flex-shrink: 0; min-width: 50px; margin: 0px; z-index: 99999999; background-color: #4AB6C2; display: flex; align-self: flex-end; position:absolute; top: 30px; right: 280px; justify-items: center; text-align: center">
+
+<!-- button icon-->
+
+<div class="button-icon8e81"  id= "floating-icon" style="align-self: center; order: 1; width: 20px; flex-grow: 1; height: 20px; margin: 0px; z-index: 2; border-radius: 0px; display: none; justify-content: center"> </div>
+
+<!-- button text-->
+
+  <h2 class="bubble-button8e81" id= "floating-text" style="align-self: center; min-width: 0px; order: 2; min-height: 0px; width: max-content; flex-grow: 0; height: max-content; margin: 0px; z-index: 3; white-space: pre-wrap; overflow: visible; font-family: 'Klavika-Medium'; font-size: 15px; color: #ffffff; line-height: 1; border-radius: 0px; opacity: 1; font-weight: 700; padding: 1.6px 0px 0px 0px">VIEW THE MAP</h2>
+</div>
+
+  <!-- floating button end-->
+
+
+<!-- BANNER LAYOUT CONTAINER STARTS -->
+
+<div class="bubble-widget-container2" id="widget_focus_content28e81" style="border-radius: 8px; opacity: 1; 
+align-content: space-between; background-color: white; min-height: 80px; background-image: url('//60297149b6d4bd8e211d4a57c397f1b9.cdn.bubble.io/f1752776987015x386765317747699300/Untitled%20design%20%288%29.svg?_gl=1*xjt0bn*_gcl_au*MTc5Mjg3MDgwNC4xNzQ3MDYxODA5*_ga*MzMyMjUyMjQ2LjE3MDY5MTE4MzU.*_ga_BFPVR2DEE2*czE3NTI3NzEyMzUkbzg5JGcxJHQxNzUyNzc2OTc5JGo2MCRsMCRoMA..');background-repeat: repeat;background-size: cover;background-position: center; display: none; position:fixed; z-index: 9999; right: 25px; min-width: 310px; width: -webkit-fill-available; align-items: center; align-content:center; border-radius: 8px; max-width: 750px; gap:5px; margin-left:5px; border-width: 1.5px; border-color:#4AB6C2; border-style: solid ">
+    
+  <!-- Main content container -->
+
+  
+  <!-- HIDE WIDGET LEFT BUTTON-->
+
+<div class="bubble-button" id="closewidget_buttonrdoo" style="overflow: visible; border-radius: 0px; padding: 4px 8px 15px 3px; min-width:fit-content; cursor: pointer; justify-self: left; justify-content: left; gap: 10px; display: flex; width: fit-content; border: none; z-index:99; position: absolute; top: -2px; ">
+
+<!-- button icon-->
+
+  <div class="closebutton-icon8e81" style="align-self: center; min-width: 25px; max-width: 25px; order: 1; min-height: 25px; max-height: 25px; width: 25px; flex-grow: 1; height: 30px; margin: 0px; z-index: 2; border-radius: 0px; justify-items: center">
+    <svg width="23" height="23" viewBox="0 0 24 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 6L6 18" stroke="black" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 6L18 18" stroke="black" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+</div>
+
+
+<!-- HIDE WIDGET BUTTON-->
+  
+<div class="bubble-content-wrapper" style="display: flex; flex-direction: row; align-items: center; justify-content: space-between; align-content:center; flex-wrap: flex; padding: 12px 8px; gap:10px">
+
+  <h1 class="bubble-event-title" id= "widget_title" style="font-size: 22px; max-width: 465px; min-width:165px; font-family: 'Davis-Sans2'; -webkit-box-orient: vertical; -webkit-line-clamp: 2; color:#000000; overflow: hidden; display:  -webkit-box;">Milwaukee in the palm of your hand!</h1>
+  
+  
+  
+ <!-- Right Side content container -->
+
+  <div class="bubble-right-content-wrapper" style="display: flex; flex-direction: row; align-items: center; justify-content: end; min-width: 120px;  gap: 20px; width: fit-content; ">
+  
+  
+  
+    <h3 class="bubble-event-description" id= "widget_description" style="font-size: 16px; font-family: 'Davis-Sans-regular'!important; display: none; min-width:auto; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; color:#000000; font-weight:700; max width:510px ">Explore must-sees, eats and dos through Milwaukee’s official digital visitor’s map.</h3>
+ 
+    
+ 
+ <!-- Button -->
+
+ <div class="bubble-button" id="main_button_bannerrdoo" style="overflow: visible; border-radius: 8px; padding:7px 8px 7px 6px; min-width:fit-content;  cursor: pointer; justify-self: center; background-color: #4AB6C2; justify-content: center; gap: 2px; font-family: 'fonnts'!important; display: flex;width: fit-content; border: none;">
+
+      <!-- button icon-->
+
+  <div class="button-iconrdoo" style="align-self: center; min-width: 19px; max-width: 19px; order: 1; min-height: 19px; max-height: 19px; width: 19px; flex-grow: 1; height: 19px; margin: 0px; z-index: 2; border-radius: 0px">
+<svg width="17" height="17" viewBox="0 0 15 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_11642_37367)">
+<path d="M15.75 7.5C15.75 12.75 9 17.25 9 17.25C9 17.25 2.25 12.75 2.25 7.5C2.25 5.70979 2.96116 3.9929 4.22703 2.72703C5.4929 1.46116 7.20979 0.75 9 0.75C10.7902 0.75 12.5071 1.46116 13.773 2.72703C15.0388 3.9929 15.75 5.70979 15.75 7.5Z" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 9.75C10.2426 9.75 11.25 8.74264 11.25 7.5C11.25 6.25736 10.2426 5.25 9 5.25C7.75736 5.25 6.75 6.25736 6.75 7.5C6.75 8.74264 7.75736 9.75 9 9.75Z" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_11642_37367">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+
+</div>
+      <!-- button text-->
+
+<h2 class="bubble-button-text" style="align-self: center; min-width: 0px; order: 2; min-height: 0px; width: max-content; flex-grow: 0; height: max-content; margin: 0px; z-index: 3; white-space: pre-wrap; overflow: visible; font-family: 'fonnts'; font-size: 11px; color: #ffffff; line-height: 1; border-radius: 0px; opacity: 1; font-weight: 800 ">EXPLORE THE MAP</h2>
+</div>
+
+ <!-- Button -->
+  
+</div>
+
+</div> 
+</div>    
+
+
+
+
+      
+
+<!-- Show/Hide Description and flaoting button properties-->
+
+<script>
+
+   function getPageWidth() {
+      return window.innerWidth || document.documentElement.clientWidth || document.body.clientWidth;
+  }
+  
+  function toggleWidgetOnLoad() {
+      const description = document.getElementById('widget_description');
+      const mainWidget = document.getElementById('widget_focus_content28e81');
+      const bannerRect = mainWidget.getBoundingClientRect();
+      const buttonText = document.getElementById("floating-text"); //button state on load
+      const iconSvg = document.getElementById("floating-icon"); //button state on load
+      const buttonFloat = document.getElementById("floating_button_widget8e81"); //button state in load
+      
+      if (!description) return;
+
+      // Show description only if width > 500 and it's hidden
+      if (bannerRect.width > 550 && description.style.display !== '-webkit-box') {
+          description.style.display = '-webkit-box';
+      }
+
+const title = document.getElementById('widget_title');
+      if (!title) return;
+
+    
+     if (bannerRect.width > 1070) {
+            title.style.fontSize= '22px';
+            title.style.maxWidth= '465px';
+            description.style.maxWidth = "400px";
+      } else if (bannerRect.width <= 1070) {
+            title.style.maxWidth= '220px';
+            title.style.minWidth= '145px';
+            description.style.maxWidth = "300px";
+      }
+ 
+    
+    
+    //set initial state of button uppon page width
+     if (getPageWidth() > 1025){
+            buttonFloat.style.right = "270px";
+            buttonFloat.style.top = "30px";
+            buttonText.textContent = "VIEW THE MAP"; // Revert text
+            buttonText.style.display = "grid";
+            buttonFloat.style.padding = "4px 9px";
+            }
+    
+            buttonText.style.color = "#ffffff";
+    
+            if (getPageWidth() > 1025 && mainWidget.style.display === "grid"){
+            iconSvg.innerHTML =  ` `; // Revert icon for desktop
+            iconSvg.style.display = "none";
+              
+            } else if (getPageWidth() <= 1025){
+             
+              title.style.maxWidth= '160px';
+              buttonFloat.style.right = "75px";
+              buttonFloat.style.top = "14px";
+              buttonFloat.style.borderRadius = "100px";
+              buttonText.textContent = "";
+              buttonFloat.style.minWidth = "46px";
+              buttonFloat.style.minHeight = "46px";
+              buttonFloat.style.padding = "0px 0px";
+              iconSvg.style.display = "grid";
+              iconSvg.innerHTML =  `<svg width="20" height="20" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_11642_37367)">
+<path d="M15.75 7.5C15.75 12.75 9 17.25 9 17.25C9 17.25 2.25 12.75 2.25 7.5C2.25 5.70979 2.96116 3.9929 4.22703 2.72703C5.4929 1.46116 7.20979 0.75 9 0.75C10.7902 0.75 12.5071 1.46116 13.773 2.72703C15.0388 3.9929 15.75 5.70979 15.75 7.5Z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 9.75C10.2426 9.75 11.25 8.74264 11.25 7.5C11.25 6.25736 10.2426 5.25 9 5.25C7.75736 5.25 6.75 6.25736 6.75 7.5C6.75 8.74264 7.75736 9.75 9 9.75Z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_11642_37367">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg> `; // Revert icon for mobile
+            }
+
+  }
+  
+  
+  
+  
+  
+
+  function updateWidgetOnResize() {
+      const description = document.getElementById('widget_description');
+      const mainWidget = document.getElementById('widget_focus_content28e81');
+      const bannerRect = mainWidget.getBoundingClientRect();
+      const buttonText = document.getElementById("floating-text"); //button state on resize
+      const iconSvg = document.getElementById("floating-icon"); //button state on resize
+      const buttonFloat = document.getElementById("floating_button_widget8e81"); //button state on resize
+      if (!description) return;
+
+
+      // Only change visibility if the widget is currently visible
+      if (description.style.display === '-webkit-box' && bannerRect.width <= 550) {
+          description.style.display = 'none';
+      } else if (description.style.display === 'none' && bannerRect.width > 550) {
+          description.style.display = '-webkit-box';
+      }
+
+const title = document.getElementById('widget_title');
+      if (!title) return;
+      
+
+      //lower title width on banner resize
+      if (bannerRect.width > 1070) {
+            title.style.maxWidth= '465px';
+            description.style.maxWidth = "400px";
+      } else if (bannerRect.width <= 1070 && bannerRect.width >500) {
+            title.style.maxWidth= '220px';
+            description.style.maxWidth = "300px";
+      }
+    
+     //lower title font on banner resize
+      if (bannerRect.width > 500) {
+            title.style.fontSize= '22px';
+      } else if (bannerRect.width <= 500) {
+            title.style.fontSize= '16px';
+            title.style.maxWidth= '175px';
+      }
+
+
+    //change button on page reize
+     if (getPageWidth() > 1025){
+        buttonFloat.style.right = "270px";
+        buttonFloat.style.top = "30px";
+        buttonFloat.style.padding = "4px 9px";
+        buttonFloat.style.minWidth = "0px";
+        buttonFloat.style.minHeight = "0px";
+       
+       if (mainWidget.style.display === "grid"){
+            buttonText.textContent = "CLOSE"; // Revert text
+            buttonText.style.padding = "1.6px 0px 0px 0px";
+            buttonFloat.style.padding = "2.3px 9px";
+       } else if (mainWidget.style.display === "none"){
+            buttonText.textContent = "VIEW THE MAP"; // Revert text
+       }
+            buttonText.style.display = "grid";
+            buttonFloat.style.borderRadius = "0px"
+            }
+    
+            buttonText.style.color = "#ffffff";
+    
+            if (getPageWidth() > 1025 && mainWidget.style.display === "none"){
+            iconSvg.innerHTML =  ` `; // Revert icon for desktop
+            iconSvg.style.display = "none";
+              
+            } else if (getPageWidth() <= 1025){
+              description.style.maxWidth = "300px";
+              buttonFloat.style.right = "75px";
+              buttonFloat.style.top = "14px";
+              buttonFloat.style.borderRadius = "100px";
+              buttonText.textContent = "";
+              buttonFloat.style.minWidth = "46px";
+              buttonFloat.style.minHeight = "46px";
+              buttonFloat.style.padding = "0px 0px";
+              iconSvg.style.display = "grid";
+           if (mainWidget.style.display === "none"){
+              iconSvg.innerHTML =  `<svg width="20" height="20" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_11642_37367)">
+<path d="M15.75 7.5C15.75 12.75 9 17.25 9 17.25C9 17.25 2.25 12.75 2.25 7.5C2.25 5.70979 2.96116 3.9929 4.22703 2.72703C5.4929 1.46116 7.20979 0.75 9 0.75C10.7902 0.75 12.5071 1.46116 13.773 2.72703C15.0388 3.9929 15.75 5.70979 15.75 7.5Z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 9.75C10.2426 9.75 11.25 8.74264 11.25 7.5C11.25 6.25736 10.2426 5.25 9 5.25C7.75736 5.25 6.75 6.25736 6.75 7.5C6.75 8.74264 7.75736 9.75 9 9.75Z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_11642_37367">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>  `; // Revert icon for mobile
+                }
+            } else if (mainWidget.style.display === "grid"){
+  
+               iconSvg.innerHTML =  `<svg width="17" height="21" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 6L6 18" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 6L18 18" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg> `; // Revert icon for mobile
+                }
+    
+  }
+  
+
+  // Handle window resize to update visibility **only if a widget is already visible**
+  window.addEventListener('resize', updateWidgetOnResize);
+</script>
+
+
+<!-- inner main button redirect action-->
+
+<script>
+document.getElementById('main_button_bannerrdoo').addEventListener('click', function() { window.open('https://map.visitmke.org/?view=map&event=visit-milwaukee&source=site-widget'); });
+</script>
+
+<!-- hidebutton action-->
+<script>
+document.getElementById('closewidget_buttonrdoo').addEventListener('click',function() { 
+ const widget = document.getElementById('bottom_banner_container');
+const button= document.getElementById('closewidget_buttonrdoo');
+
+widget.style.display = 'none';
+button.style.display = 'none';
+});
+</script>
+    
+
+
+     
+
+<script>
+ 
+  function getPageWidth() {
+      return window.innerWidth || document.documentElement.clientWidth || document.body.clientWidth;
+  }
+
+  function toggleCurrentWidget() {
+      const mainWidget = document.getElementById('widget_focus_content28e81');
+      const description = document.getElementById('widget_description');
+      const title = document.getElementById('widget_title');
+      const buttonFloat = document.getElementById("floating_button_widget8e81");
+    
+
+      if (mainWidget.style.display === 'grid') {
+          mainWidget.style.display = 'none';
+          buttonFloat.style.padding = "4px 9px";
+      } else {
+          mainWidget.style.display = 'grid';
+        
+         const bannerRect = mainWidget.getBoundingClientRect();
+
+          if (bannerRect.width <= 550) {
+          description.style.display = 'none';
+          title.style.fontSize= '16px';
+          title.style.maxWidth= '175px';  
+      } else if (bannerRect.width > 550) {
+          description.style.display = '-webkit-box';
+      }
+        
+        
+      }
+
+      updateWidgetPosition();
+      toggleWidgetOnLoad();
+  }
+  
+   function updateWidgetPosition() {
+      const mainWidget = document.getElementById('widget_focus_content28e81');
+      const button = document.getElementById('floating_button_widget8e81');
+      const buttonRect = button.getBoundingClientRect();
+
+      if (mainWidget.style.display === 'grid') {
+        
+          mainWidget.style.top = buttonRect.top + 50 + 'px';
+          mainWidget.style.right = button.style.right;
+          mainWidget.style.position = 'fixed';
+      }
+   }
+  
+ 
+  // Ensure widgets are hidden on page load
+  document.addEventListener("DOMContentLoaded", function() {
+      document.getElementById('widget_focus_content28e81').style.display = 'none';
+      toggleWidgetOnLoad();
+  });
+
+  // Handle button click to toggle the correct widget
+  document.getElementById('floating_button_widget8e81').addEventListener('click', toggleCurrentWidget);
+
+</script>
+
+
+
+<!-- TOGGLE FLOATING BUTTON STATE-->
+
+<script>
+   function getPageWidth() {
+      return window.innerWidth || document.documentElement.clientWidth || document.body.clientWidth;
+  }
+  
+    function toggleFloatingButton() {
+        const buttonText = document.getElementById("floating-text");
+        const iconSvg = document.getElementById("floating-icon");
+        const buttonFloat = document.getElementById("floating_button_widget8e81");
+        const leftbutton = document.getElementById('closewidget_buttonrdoo');
+        const mainWidget = document.getElementById('widget_focus_content28e81');
+        const widgetRect = mainWidget.getBoundingClientRect();
+
+        // Toggle state
+        const isActive = buttonFloat.getAttribute("data-active") === "true";
+        
+        if (isActive) {
+            buttonFloat.style.backgroundColor = "#4AB6C2";
+      
+            
+  
+            leftbutton.style.display = "none";
+          
+            if (getPageWidth() > 1025){
+            buttonText.textContent = "VIEW THE MAP"; // Revert text
+              buttonText.style.display = "grid";
+              buttonFloat.style.padding = "4px 9px";
+            }
+            buttonText.style.color = "#ffffff";
+            if (getPageWidth() > 1025){
+            iconSvg.innerHTML =  ` `; // Revert icon for desktop
+              iconSvg.style.display = "none";
+            } else if (getPageWidth() <= 1025){
+              buttonFloat.style.padding = "0px";
+              iconSvg.style.display = "grid";
+              iconSvg.innerHTML =  `<svg width="20" height="20" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_11642_37367)">
+<path d="M15.75 7.5C15.75 12.75 9 17.25 9 17.25C9 17.25 2.25 12.75 2.25 7.5C2.25 5.70979 2.96116 3.9929 4.22703 2.72703C5.4929 1.46116 7.20979 0.75 9 0.75C10.7902 0.75 12.5071 1.46116 13.773 2.72703C15.0388 3.9929 15.75 5.70979 15.75 7.5Z" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 9.75C10.2426 9.75 11.25 8.74264 11.25 7.5C11.25 6.25736 10.2426 5.25 9 5.25C7.75736 5.25 6.75 6.25736 6.75 7.5C6.75 8.74264 7.75736 9.75 9 9.75Z" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_11642_37367">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg> `; // Revert icon for mobile
+            }
+          
+            buttonFloat.setAttribute("data-active", "false");
+        } else {
+            buttonFloat.style.backgroundColor = "grey";
+           if (getPageWidth() > 1025){
+            buttonText.textContent = "CLOSE"; // Change text
+            buttonText.style.display = "grid";
+            buttonText.style.padding = "1.6px 0px 0px 0px";
+            buttonFloat.style.padding = "2.3px 9px";
+           }  else if (getPageWidth() <= 1025){
+             buttonText.style.display = "none";
+           }
+          
+            leftbutton.style.display = "grid";
+            buttonText.style.color = "white";
+            iconSvg.style.display = "block";
+            iconSvg.innerHTML = `
+                <svg width="17" height="21" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 6L6 18" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 6L18 18" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+            `; // Change icon (X or close)
+            buttonFloat.setAttribute("data-active", "true");
+          }
+          
+        };
+        
+        
+        <!-- hidebutton action-->
+
+  function hideWidgets () {
+  const largeWidget= document.getElementById('widget_focus_content28e81');
+  
+  
+  
+  largeWidget.style.display = 'none';
+  
+  };
+  
+     
+
+  
+
+document.getElementById('floating_button_widget8e81').addEventListener("click", toggleFloatingButton);
+        
+
+  
+</script>
+  
+
+
+<!-- left hidebutton action-->
+<script>
+
+  document.getElementById('closewidget_buttonrdoo').addEventListener("click", function (){
+  toggleFloatingButton(this);
+  hideWidgets();
+  });
+</script>
+
+
+
+
+  
+  
+ <style>
+@font-face {
+  font-family: 'Davis-Sans-regular';
+  src: url('https://e8be720ae07b6b29561e4c9dcb898f75.cdn.bubble.io/d186/f1752779247044x973554952058439200/fonnts.com-Davis_Sans_Regular.otf');
+}
+
+ h3 {
+        font-family: 'Davis-Sans-regular' !important;
+-webkit-font-smoothing: antialiased;
+    }
+   
+   
+ @font-face {
+  font-family: 'Davis-Sans2';
+  src: url('https://70db9f7f387cdf2cdf564f8d9d24cea1.cdn.bubble.io/d186/f1720590384219x675551704725057000/d%20%281%29.otf');
+}
+
+ h1 {
+        font-family: 'Davis-Sans2' !important;
+-webkit-font-smoothing: antialiased;
+    }
+
+   
+   @font-face {
+  font-family: 'Davis-Sans-medium';
+  src: url('https://e8be720ae07b6b29561e4c9dcb898f75.cdn.bubble.io/d186/f1753802160848x201059027854992200/fonnts.com-Davis_Sans_Medium.otf');
+}
+
+ h2 {
+        font-family: 'Davis-Sans-medium' !important;
+-webkit-font-smoothing: antialiased;
+    }
+     
+     
+     .safari-style {
+    font-weight: 500 !important;
+    line-height: 16px !important;
+  }
+
+     .chrome-style {
+    font-weight: 700 !important;
+  }
+     
+     .default-style {
+    font-weight: 700 !important;
+  }
+
+</style>
+
+
+
+        <!-- web browser style conditional-->
+
+<script>
+  const buttonText = document.getElementById("floating-text");
+
+  const isSafari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+  const isChrome = /Chrome/.test(navigator.userAgent) && /Google Inc/.test(navigator.vendor);
+
+  if (isSafari) {
+    buttonText.className = "safari-style";
+  } else if (isChrome) {
+    buttonText.className = "chrome-style";
+  } else {
+    buttonText.className = "default-style";
+  }
+</script>
+  
